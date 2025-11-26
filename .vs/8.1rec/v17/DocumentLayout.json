@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\8.1rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC68760-4CCE-9B20-5FEA-CE85D169ADEF}|8.1rectest\\8.1rectest.vcxproj|C:\\Users\\User\\source\\repos\\8.1rec\\8.1rectest\\8.1rectest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6DC68760-4CCE-9B20-5FEA-CE85D169ADEF}|8.1rectest\\8.1rectest.vcxproj|solutionrelative:8.1rectest\\8.1rectest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D8FC8B-D56F-409A-8423-EBC118C365EB}|8.1rec.vcxproj|C:\\Users\\User\\source\\repos\\8.1rec\\8.1rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{39D8FC8B-D56F-409A-8423-EBC118C365EB}|8.1rec.vcxproj|solutionrelative:8.1rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "8.1rectest.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\8.1rec\\8.1rectest\\8.1rectest.cpp",
+              "RelativeDocumentMoniker": "8.1rectest\\8.1rectest.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\8.1rec\\8.1rectest\\8.1rectest.cpp",
+              "RelativeToolTip": "8.1rectest\\8.1rectest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T22:44:37.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "8.1rec.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\8.1rec\\8.1rec.cpp",
+              "RelativeDocumentMoniker": "8.1rec.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\8.1rec\\8.1rec.cpp",
+              "RelativeToolTip": "8.1rec.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T08:41:02.832Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
